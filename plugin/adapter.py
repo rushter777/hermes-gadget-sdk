@@ -21,7 +21,7 @@ config.yaml::
           auto_home: true        # first approved device becomes the gadget home channel
           unauthorized_dm_behavior: pair
 
-Secrets (``~/.hermes/.env``): ``GADGET_ACCESS_TOKEN`` (optional shared token).
+One optional setting, the shared access token, is read from the gateway environment.
 """
 
 from __future__ import annotations
